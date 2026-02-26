@@ -1,0 +1,135 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #e0e0e0;
+    color: #222;
+}
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    padding: 32px;
+}
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #888;
+}
+h1 {
+    margin-bottom: 8px;
+    color: #444;
+}
+.about {
+    margin: 24px 0;
+}
+.info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.info-section {
+    flex: 1 1 220px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 16px;
+    color: #333;
+}
+.info-section a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: normal;
+}
+.info-section a:active {
+    color: #222;
+}
+.portfolio {
+    margin-top: 32px;
+}
+.portfolio-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.portfolio-item {
+    background: #e3e3e3;
+    border-radius: 8px;
+    padding: 12px 16px;
+    min-width: 180px;
+    color: #222;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.portfolio-item:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 8px rgba(136,136,136,0.2);
+}
+.social {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+.social a {
+    text-decoration: none;
+    color: #888;
+    font-weight: bold;
+    transition: background 0.2s ease-in-out, color 0.2s ease-in-out, transform 0.2s ease-in-out;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: #f5f5f5;
+    display: inline-block;
+}
+.social a:hover {
+    background: #e0e0e0;
+    color: #222;
+}
+.social a:active {
+    background: #bdbdbd;
+    color: #222;
+    transform: scale(0.95);
+}
+.info-section:active {
+    background: #e0e0e0;
+    transform: scale(0.98);
+}
+button, .portfolio-item, .social a, .info-section {
+    cursor: pointer;
+}
+.icon-contact {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    margin-right: 8px;
+    margin-bottom: 2px;
+}
+.contact-row {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-bottom: 6px;
+}
+.wa-link, .email-link {
+    padding: 4px 10px;
+    border-radius: 6px;
+    transition: background 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+.wa-link:hover, .email-link:hover {
+    background: #e0e0e0;
+    color: #222;
+}
+@media (max-width: 600px) {
+    .profile {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .info {
+        flex-direction: column;
+    }
+}
